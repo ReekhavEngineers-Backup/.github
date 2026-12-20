@@ -1,3 +1,5 @@
+<img src="https://portal.reekhav.com/assets/reekhav-logo.png" alt="Reekhav Engineers" width="120" />
+
 # Reekhav Engineers
 
 **Website:** [www.reekhav.com](https://www.reekhav.com)
