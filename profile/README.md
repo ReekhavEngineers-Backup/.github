@@ -2,6 +2,7 @@
 
 # Reekhav Engineers
 
+**Transmission Line Engineering & Software Infrastructure** · Ahmedabad, Gujarat, India  
 **Website:** [www.reekhav.com](https://www.reekhav.com)
 
 Reekhav Engineers is a transmission line engineering and infrastructure firm building specialized engineering software, internal operations tooling, and self-hosted cloud infrastructure.
